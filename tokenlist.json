@@ -1,0 +1,15 @@
+{
+  "name": "Wrapped Takt (wTAKT) Base Token List",
+  "timestamp": "2026-12-14T14:45:00Z",
+  "version": { "major": 1, "minor": 0, "patch": 0 },
+  "tokens": [
+    {
+      "chainId": 8453,
+      "address": "0x3A139a78a979355913e6929A0891Ad62ADEe4E53",
+      "name": "Wrapped Takt",
+      "symbol": "wTAKT",
+      "decimals": 12,
+      "logoURI": "https://labs.aifast.com.tr/assets/takt/wtakt-logo-256.png"
+    }
+  ]
+}
