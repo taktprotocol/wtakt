@@ -14,5 +14,5 @@ Official Base Mainnet ERC-20 representation of **Takt (`TAKT`)**, backed 1:1 by 
 - **wTAKT Live Stats & Markets:** https://labs.aifast.com.tr/wtakt.php
 - **Trade (ETH / USDC / USDT):** https://labs.aifast.com.tr/market.php
 - **1:1 Proof-of-Reserve Bridge:** https://labs.aifast.com.tr/bridge.php
-- **Main Protocol Repo:** https://github.com/System-jsBackend/takt-protocol
+- **Main Protocol Repo:** https://github.com/taktprotocol/takt-protocol
 - **Contact:** help@aifast.com.tr
